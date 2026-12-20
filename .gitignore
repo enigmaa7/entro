@@ -1,0 +1,9 @@
+.idea/
+**__pycache__**
+.vscode
+venv/
+excel/
+registry/
+.env.*
+registry-mapping/
+output/

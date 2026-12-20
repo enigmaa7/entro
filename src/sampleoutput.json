@@ -1,0 +1,72 @@
+{
+  "date_value": "20-12-2026",
+  "date": [
+    {
+      "customer_name": "Forline",
+      "item": "040",
+      "quantity": "4",
+      "price": "3200",
+      "type_of_payment": true,
+      "rr": true,
+      "GST": true,
+      "complaint": true
+    },
+    {
+      "customer_name": "ASIF",
+      "item": "030",
+      "quantity": "5",
+      "price": "540",
+      "type_of_payment": false,
+      "rr": true,
+      "GST": true,
+      "complaint": true
+    },
+    {
+      "customer_name": "Firo",
+      "item": "01",
+      "quantity": "4",
+      "price": "20",
+      "type_of_payment": true,
+      "rr": true,
+      "GST": false,
+      "complaint": true
+    }
+  ],
+  "warnings": [
+    {
+      "index": 0,
+      "customer_name": "Forline",
+      "issues": [
+        "customer_name: low OCR confidence (11) on '| Custom . Forline'",
+        "item: low OCR confidence (33) on 'jlern +: O40'",
+        "quantity: looks like 'AxB' ('x4') but read as '4'; a factor may be missing",
+        "type_of_payment: low OCR confidence (48) on 'top CAype 2, Pryment) = Tr'",
+        "GST: low OCR confidence (20) on 'OST c bruce'",
+        "complaint: low OCR confidence (40) on 'Comypiasst « Me'"
+      ]
+    },
+    {
+      "index": 1,
+      "customer_name": "ASIF",
+      "issues": [
+        "customer_name: low OCR confidence (44) on 'Cuslomun » ASIE'",
+        "item: low OCR confidence (42) on 'thm : 020'",
+        "quantity: looks like 'AxB' ('XS') but read as '5'; a factor may be missing",
+        "price: low OCR confidence (33) on 'pure = SYo'",
+        "type_of_payment: low OCR confidence (49) on 'hop = Fabe'",
+        "complaint: low OCR confidence (28) on 'Complacl = trun'"
+      ]
+    },
+    {
+      "index": 2,
+      "customer_name": "Firo",
+      "issues": [
+        "item: low OCR confidence (37) on 'hem = U1)'",
+        "quantity: low OCR confidence (42) on 'Value by'",
+        "price: low OCR confidence (25) on 'Pee 2 loo'",
+        "type_of_payment: low OCR confidence (35) on 'bop > Trae |'",
+        "complaint: low OCR confidence (48) on 'Complain * dome'"
+      ]
+    }
+  ]
+}
